@@ -1,8 +1,8 @@
-const VERSION = "apagar-v1";
+const VERSION = "apagar-v2";
 const ASSETS = [
   "./index.html",
   "./style.css?v=1",
-  "./app.js?v=1",
+  "./app.js?v=2",
   "./manifest.json",
   "./Logo-gw.png"
 ];
